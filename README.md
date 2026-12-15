@@ -12,7 +12,7 @@ I believe in continuous learning and improving every day. I'm documenting my lea
 * ✉️  You can contact me at [santhosh7santhuu@gmail.com](mailto:santhosh7santhuu@gmail.com)
 * 🚀  I'm currently working on [Practising Python and documenting my learning journey on GitHub](http://github.com/vsanthoshdev/ConsistencyAI.git)
 * 🧠  I'm currently learning Python Programming, Data Structures and Algorithms, and Machine Learning.
-* 👥  I'm looking to collaborate on Beginner-friendly Python projects and learning opportunities.
+* 👥  I'm looking to Collaborate on Beginner-friendly Python projects and learning opportunities.
 
 <p align="left">
 <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
